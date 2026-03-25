@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artemisa Perfumería EC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --gold:#d4af37;
+      --bg:#0b0b0c;
+      --card:#121214;
+      --muted:#9b9b9b;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:var(--bg);
+      color:#fff;
+      overflow-x:hidden;
+    }
+    header{
+      position:sticky;top:0;z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(0,0,0,0.6);
+      padding:15px 30px;
+      display:flex;justify-content:space-between;align-items:center;
+      border-bottom:1px solid rgba(255,255,255,0.05);
+    }
+    header h1{
+      font-family:'Playfair Display',serif;
+      color:var(--gold);
+      letter-spacing:1px;
+      margin:0;
+      font-size:22px;
+    }
+    nav a{
+      color:#fff;
+      margin-left:20px;
+      text-decoration:none;
+      font-size:14px;
+      opacity:.8;
+      transition:.3s;
+    }
+    nav a:hover{opacity:1;color:var(--gold)}.hero{
+  height:90vh;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;
+  background: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)), url('https://images.unsplash.com/photo-1596464716127-f2a82984de30') center/cover;
+  padding:20px;
+}
+.hero h2{
+  font-family:'Playfair Display',serif;
+  font-size:48px;
+  margin:0;
+  letter-spacing:1px;
+  animation:fadeUp 1.2s ease;
+}
+.hero p{
+  color:var(--muted);
+  max-width:500px;
+  margin:15px 0 25px;
+  animation:fadeUp 1.5s ease;
+}
+.cta{
+  background:var(--gold);
+  color:#000;
+  padding:14px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+  animation:fadeUp 1.8s ease;
+}
+.cta:hover{transform:scale(1.05);box-shadow:0 0 20px var(--gold)}
+
+.section{padding:60px 20px}
+.title{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  margin-bottom:40px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.product{
+  background:var(--card);
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+  transition:.4s;
+  position:relative;
+  overflow:hidden;
+}
+.product::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;width:100%;height:100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.05),transparent);
+  opacity:0;transition:.4s;
+}
+.product:hover::before{opacity:1}
+.product:hover{transform:translateY(-8px)}
+.product img{
+  width:100%;border-radius:10px;
+}
+.product h3{margin:10px 0 5px}
+.price{color:var(--gold);font-weight:600}
+.badge{
+  position:absolute;top:10px;left:10px;
+  background:var(--gold);
+  color:#000;padding:4px 8px;font-size:12px;border-radius:5px;
+}
+.btn{
+  display:inline-block;margin-top:10px;
+  padding:10px 18px;border-radius:20px;
+  background:#fff;color:#000;text-decoration:none;font-size:14px;
+  transition:.3s;
+}
+.btn:hover{background:var(--gold)}
+
+.trust{
+  display:flex;flex-wrap:wrap;gap:20px;justify-content:center;
+  text-align:center;
+}
+.trust div{
+  max-width:200px;font-size:14px;color:var(--muted)
+}
+
+.scarcity{
+  text-align:center;margin-top:40px;color:var(--gold);
+  font-size:14px;
+}
+
+footer{
+  background:#000;padding:30px;text-align:center;font-size:13px;color:var(--muted)
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>ARTEMISA</h1>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#productos">Tienda</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header><section class="hero">
+  <h2>El lujo se reconoce antes de hablar</h2>
+  <p>Fragancias seleccionadas para quienes entienden que la presencia empieza con el aroma.</p>
+  <a class="cta" href="#productos">Explorar colección</a>
+</section><section id="productos" class="section">
+  <div class="title">Colección Exclusiva</div>
+  <div class="products"><div class="product">
+  <div class="badge">Top ventas</div>
+  <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f">
+  <h3>Dior Sauvage</h3>
+  <p class="price">$90</p>
+  <a class="btn" href="https://wa.me/593000000000?text=Quiero%20Dior%20Sauvage">Comprar</a>
+</div>
+
+<div class="product">
+  <div class="badge">Edición premium</div>
+  <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de">
+  <h3>Bleu de Chanel</h3>
+  <p class="price">$110</p>
+  <a class="btn" href="https://wa.me/593000000000?text=Quiero%20Bleu%20de%20Chanel">Comprar</a>
+</div>
+
+  </div>  <div class="scarcity">⚠️ Stock limitado • Alta demanda esta semana</div>
+</section><section class="section">
+  <div class="title">Por qué elegir Artemisa</div>
+  <div class="trust">
+    <div>✔ Perfumes seleccionados cuidadosamente</div>
+    <div>✔ Entregas seguras en Ecuador</div>
+    <div>✔ Atención personalizada por WhatsApp</div>
+  </div>
+</section><footer>
+  © 2026 Artemisa Perfumería EC • Experiencia premium en fragancias
+</footer></body>
+</html>
